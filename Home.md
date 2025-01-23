@@ -1,1 +1,1 @@
-Welcome to the nejakagamesa wiki!
+Vítejte na wiki hry Stopy Času!
